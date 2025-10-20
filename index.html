@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MLT Wine - Discover Georgian Wine Heritage</title>
+    <meta name="description" content="Explore the rich history and traditions of Georgian wine, the birthplace of winemaking with over 8,000 years of heritage">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'wine-red': '#722F37',
+                        'wine-dark': '#4A1C21',
+                        'wine-gold': '#D4AF37',
+                        'grape-purple': '#6B2D5C',
+                        'vine-green': '#2D5A27'
+                    },
+                    fontFamily: {
+                        'serif': ['Georgia', 'serif'],
+                        'cursive': ['cursive', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        .hero-bg {
+            background: linear-gradient(rgba(114, 47, 55, 0.7), rgba(74, 28, 33, 0.8)), 
+                        url('suratebi/venaxi.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .section-bg {
+            background-color: #f8f5f2;
+        }
+        .wine-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .wine-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(114, 47, 55, 0.15);
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-white font-sans">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/90 backdrop-blur-sm z-50 shadow-sm">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <a href="#" class="text-2xl font-bold text-wine-red font-cursive">MLT Wine</a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#history" class="text-gray-700 hover:text-wine-red transition-colors">History</a>
+                    <a href="#georgian-wine" class="text-gray-700 hover:text-wine-red transition-colors">Georgian Wine</a>
+                    <a href="#grape-varieties" class="text-gray-700 hover:text-wine-red transition-colors">Grapes</a>
+                    <a href="#facts" class="text-gray-700 hover:text-wine-red transition-colors">Facts</a>
+                </div>
+                <button class="md:hidden text-wine-red">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-bg min-h-screen flex items-center justify-center text-white">
+        <div class="text-center px-6 max-w-4xl">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 font-cursive">MLT Wine</h1>
+            <p class="text-xl md:text-2xl mb-8 opacity-90">Discover the Ancient Art of Georgian Winemaking</p>
+            <a href="#history" class="bg-wine-gold text-wine-dark px-8 py-3 rounded-full font-semibold hover:bg-yellow-500 transition-colors inline-block">
+                Explore History
+            </a>
+        </div>
+    </header>
+
+    <!-- History Section -->
+    <section id="history" class="py-20 section-bg">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-wine-dark mb-4">კომპანია MLT <br>company MLT</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">„MLT WINE“ — ქართული ტრადიციებისა და თანამედროვე ხედვის სინთეზი საქართველოდან.
+ჩვენ ვქმნით ნატურალურ ღვინოს, რომელიც ინახავს ქართული ვაზის ავთენტურ გემოს და ჩვენი მიწის უნიკალურობას.<br><br>"MLT WINE" — a synthesis of Georgian traditions and modern vision from Georgia.
+We create natural wine that preserves the authentic taste of Georgian vines and the uniqueness of our land</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="suratebi/naturmorti.jpg" alt="Ancient Georgian wine artifacts" class="rounded-lg shadow-lg w-full" loading="lazy">
+                </div>
+                <div class="space-y-6">
+                    <div class="bg-white p-6 rounded-lg wine-card">
+                        <h3 class="text-2xl font-bold text-wine-red mb-3">ღვინის დაყენება<br>wine making</h3>
+                        <p class="text-gray-700">მლტ ღვინო“ სპეციალიზებულია ნატურალური ღვინის წარმოებაში — ქიმიური დანამატებისა და ხელოვნური საფუარების გარეშე.
+თითოეული ბოთლი მზადდება შერჩეული ყურძნისგან, ტრადიციული მეთოდებით.
+ჩვენი ღვინო ინახავს ნამდვილი ქართული გემოსა და არომატის ავთენტურობას.  <br> MLT Wine specializes in the production of natural wine — without chemical additives or artificial yeasts.
+Each bottle is made from selected grapes, using traditional methods.
+Our wine preserves the authenticity of true Georgian taste and aroma.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg wine-card">
+                        <h3 class="text-2xl font-bold text-wine-red mb-3">რა გამოგვარჩევს <br> what sets us apart</h3>
+                        <p class="text-gray-700">ნატურალური წარმოება — ღვინო მზადდება მხოლოდ ადგილზე მოყვანილი ყურძნით, დანამატების გარეშე. ხარისხი — თითოეული ბოთლი ინდივიდუალურად მოწმდება სისუფთავისა და გემოს შენარჩუნებისთვის.
+ტრადიცია და პასუხისმგებლობა — საოჯახო გამოცდილება, შერწყმული თანამედროვე სტანდარტებთან.<br>Natural production — The wine is made only from grapes grown on site., without additives. Quality — each bottle is individually checked for purity and taste preservation.
+Tradition and responsibility — family experience, combined with modern standards.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Georgian Wine Section -->
+    <section id="georgian-wine" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-wine-dark mb-4">ქართული ღვინის ტრადიცია<br>Georgian Wine Traditions</h2>
+                <p class="text-xl text-gray-600">საქართველო არის ქვეყნის სამშობლო, სადაც ღვინის კულტურა ათასწლეულებს ითვლის.
+ქვევრის ტრადიცია და ვაზის მოვლის ცოდნა თაობიდან თაობას გადაეცემა, რაც ჩვენს ღვინოს უნიკალურ ხასიათს ანიჭებს.
+ქართული ღვინო დღესაც რჩება ეროვნული იდენტობისა და ბუნებასთან ჰარმონიის სიმბოლოდ.<br><br>Georgia is the homeland of a country where wine culture dates back thousands of years.
+The tradition of qvevri and the knowledge of vine care are passed down from generation to generation, which gives our wine a unique character.
+Georgian wine remains a symbol of national identity and harmony with nature today</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-wine-red text-white p-8 rounded-lg wine-card text-center">
+                    <div class="text-4xl mb-4">
+                        <i class="fas fa-wine-bottle"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">500+ Grape Varieties</h3>
+                    <p>Georgia is home to over 500 indigenous grape varieties, many found nowhere else in the world.</p>
+                </div>
+
+                <div class="bg-wine-gold text-wine-dark p-8 rounded-lg wine-card text-center">
+                    <div class="text-4xl mb-4">
+                        <i class="fas fa-history"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">UNESCO Heritage</h3>
+                    <p>The traditional Qvevri winemaking method is inscribed on UNESCO's Intangible Cultural Heritage list.</p>
+                </div>
+
+                <div class="bg-vine-green text-white p-8 rounded-lg wine-card text-center">
+                    <div class="text-4xl mb-4">
+                        <i class="fas fa-globe-europe"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Wine Regions</h3>
+                    <p>Distinct wine regions including Kakheti, Kartli, Imereti, and Racha-Lechkhumi with unique terroirs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Grape Varieties Section -->
+    <section id="grape-varieties" class="py-20 section-bg">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-wine-dark mb-4">Iconic Georgian Grape Varieties</h2>
+                <p class="text-xl text-gray-600">Discover the unique grapes that define Georgian wine</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white rounded-lg overflow-hidden wine-card">
+                    <img src="suratebi/foto1.jpg" alt="Saperavi grapes" class="w-full h-48 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-wine-red mb-2">Saperavi</h3>
+                        <p class="text-gray-600">Deep red teinturier grape producing full-bodied, age-worthy wines with dark fruit flavors.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg overflow-hidden wine-card">
+                    <img src="suratebi/foto2.jpg" alt="Rkatsiteli grapes" class="w-full h-48 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-wine-red mb-2">Rkatsiteli</h3>
+                        <p class="text-gray-600">White grape variety known for its high acidity and ability to produce diverse wine styles.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg overflow-hidden wine-card">
+                    <img src="suratebi/mwvane.jpg" alt="Mtsvane grapes" class="w-full h-48 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-wine-red mb-2">Mtsvane</h3>
+                        <p class="text-gray-600">"Green" grape producing aromatic white wines with notes of citrus and white flowers.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg overflow-hidden wine-card">
+                    <img src="suratebi/foto4.jpg" alt="Alexandrouli grapes" class="w-full h-48 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-wine-red mb-2">Alexandrouli</h3>
+                        <p class="text-gray-600">Red grape used in semi-sweet wines and often blended with Mujuretuli.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facts Section -->
+    <section id="facts" class="py-20 bg-wine-dark text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-wine-gold mb-4">Fascinating Wine Facts</h2>
+                <p class="text-xl opacity-90">Discover amazing facts about Georgian wine culture</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-wine-red p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-3">Language Connection</h3>
+                    <p>The Georgian word "ghvino" (wine) shares roots with words in other languages, suggesting ancient trade connections.</p>
+                </div>
+
+                <div class="bg-wine-red p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-3">Supra Tradition</h3>
+                    <p>Georgian feasts (Supra) are led by a Tamada (toastmaster) who guides wine toasts celebrating life and friendship.</p>
+                </div>
+
+                <div class="bg-wine-red p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-3">Natural Winemaking</h3>
+                    <p>Qvevri winemaking is considered one of the earliest forms of natural wine production, using minimal intervention.</p>
+                </div>
+
+                <div class="bg-wine-red p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-3">Wine in Religion</h3>
+                    <p>Wine plays a central role in Georgian Orthodox Christianity, symbolizing the blood of Christ.</p>
+                </div>
+
+                <div class="bg-wine-red p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-3">Export History</h3>
+                    <p>Georgian wine was exported throughout the ancient world, reaching Egypt, Greece, and the Roman Empire.</p>
+                </div>
+
+                <div class="bg-wine-red p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-3">Soviet Era</h3>
+                    <p>Despite Soviet industrialization, many Georgian families maintained traditional winemaking practices secretly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-wine-dark mb-4">Georgian Wine Country</h2>
+                <p class="text-xl text-gray-600">Scenes from the birthplace of wine</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <img src="suratebi/venaxi.jpg" alt="Georgian vineyard landscape" class="rounded-lg w-full h-48 object-cover" loading="lazy">
+                <img src="suratebi/foto9.jpg" alt="Traditional Qvevri wine vessels" class="rounded-lg w-full h-48 object-cover" loading="lazy">
+                <img src="suratebi/foto10.jpg" alt="Wine tasting in Georgia" class="rounded-lg w-full h-48 object-cover" loading="lazy">
+                <img src="suratebi/foto5.jpg" alt="Georgian grape harvest" class="rounded-lg w-full h-48 object-cover" loading="lazy">
+                <img src="suratebi/foto13.jpg" alt="Wine cellar in Georgia" class="rounded-lg w-full h-48 object-cover" loading="lazy">
+                <img src="suratebi/foto7.jpg" alt="Georgian winemaking tools" class="rounded-lg w-full h-48 object-cover" loading="lazy">
+                <img src="suratebi/foto3.jpg" alt="Traditional Georgian feast" class="rounded-lg w-full h-48 object-cover" loading="lazy">
+                <img src="suratebi/yurdzeni3.jpg" alt="Georgian wine bottles" class="rounded-lg w-full h-48 object-cover" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="text-center">
+                <h3 class="text-3xl font-bold text-wine-gold font-cursive mb-4">MLT Wine</h3>
+                <p class="text-gray-400 mb-6">tel:+995 577 40 02 90 <br><br>sarti.wine@gmail.com</p>
+                <div class="flex justify-center space-x-6 mb-6">
+                    <a href="#" class="text-gray-400 hover:text-wine-gold transition-colors">
+                        <i class="fab fa-facebook text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-wine-gold transition-colors">
+                        <i class="fab fa-instagram text-xl"></i>
+                    </a>
+                </div>
+                <p class="text-gray-500 text-sm">&copy; 2024 MLT Wine. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Mobile menu toggle (basic implementation)
+        document.querySelector('button').addEventListener('click', function() {
+            const nav = document.querySelector('.hidden.md\\:flex');
+            nav.classList.toggle('hidden');
+            nav.classList.toggle('flex');
+            nav.classList.toggle('flex-col');
+            nav.classList.toggle('absolute');
+            nav.classList.toggle('top-16');
+            nav.classList.toggle('left-0');
+            nav.classList.toggle('right-0');
+            nav.classList.toggle('bg-white');
+            nav.classList.toggle('p-4');
+            nav.classList.toggle('space-y-4');
+        });
+
+        // Data for wine facts (extensible)
+        const wineFacts = [
+            {
+                "title": "Ancient Origins",
+                "content": "Georgia's winemaking tradition dates back 8,000 years, making it the oldest wine-producing region in the world."
+            },
+            {
+                "title": "Qvevri Tradition",
+                "content": "Traditional clay vessels called Qvevri are used for fermentation and aging, buried underground for temperature stability."
+            },
+            {
+                "title": "Grape Diversity",
+                "content": "Georgia boasts over 500 indigenous grape varieties, many of which are not found anywhere else on Earth."
+            }
+        ];
+    </script>
+</body>
+</html>
